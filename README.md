@@ -1,5 +1,4 @@
-# Business-Analytics---Dashboard
-# Sales Intelligence Dashboard
+# Business-Analytics---Sales Intelligence Dashboard
 
 A six-tab sales dashboard built from a cleaned sales model. It shows delivered revenue and margin, compares products, customers, states, and salespeople, and ends with a short list of follow-up actions.
 
