@@ -2,7 +2,7 @@
 
 A six-tab sales dashboard built from a cleaned sales model. It shows delivered revenue and margin, compares products, customers, states, and salespeople, and ends with a short list of follow-up actions.
 
-**Live view:** [file:///C:/Users/Parmesh/OneDrive/Desktop/Courses%20&%20Certificates/Business%20Analytics%20Project/Sales%20Dashboard/neon-sales-dashboard.html]
+**Live view:** [https://prong-gosling-e4u6j.drophtml.run/]
 
 ---
 
